@@ -28,9 +28,11 @@ if(choice==1) :
     n1 = n+1
     n2 = n+2
     n3 = n+3
-    print("next 3 are:",n1,n2,n3)
+    print("next 3 no. are:",n1,n2,n3)
 elif choice==2 :
     n1 = n-1
     n2 = n-2
     n3 = n-3
-    print("next 3 are:",n1,n2,n3)
+    print("previous 3 no. are:",n1,n2,n3)
+else :
+    print ("Invalid Input :")
