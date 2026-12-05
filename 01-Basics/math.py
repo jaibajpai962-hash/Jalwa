@@ -10,3 +10,4 @@ avg = total/5
 percentage = avg*100
 
 print (" Average Marks :",avg,"Percentage Marks :",percentage,"Total Marks :",total)
+
