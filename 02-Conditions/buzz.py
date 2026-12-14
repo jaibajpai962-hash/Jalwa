@@ -15,3 +15,13 @@ if c in 'aeiouAeiou' :
     print("Vowel :",c)
 else :
     print("Consonant :",c)
+
+## 12. Write a program to input sales if sales is greater than 200000 calculate 5% tax otherwise no tax ?
+
+sales = int (input("Enter sales :"))
+
+if sales < 200000 :
+    tax = (sales *5/100)
+    print("Sales :", sales)
+else :
+    print("NO tax:", sales)

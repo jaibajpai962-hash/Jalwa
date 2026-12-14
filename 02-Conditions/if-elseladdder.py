@@ -44,3 +44,24 @@ elif days >300 and days <= 365:
        print("Salary :",salary)
 else :
        print("Wrong Input :")
+
+'''WAP to input salary from employee and calculate income tax where,
+0 to 5L - 0%
+Next 10L - 10%
+Next 10L - 12.5%
+Next 10L - 15%
+Next 10L - 20%
+After 45L - 30%'''
+
+salary = int(input("Enter a salary :"))
+
+if salary >0 and salary <= 500000 :
+       tax = 0
+       print ("Tax :",tax)
+elif salary >500000 and salary <= 1500000 :
+       tax = salary*10/100
+       print("Tax :",tax)
+
+elif salary >1500000 and salary <= 2500000 :
+       tax = salary*10/100
+       print("Tax :",tax)
