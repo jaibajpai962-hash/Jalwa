@@ -52,3 +52,29 @@ for i in range (1,11,2):
     total = total+i
 
 print("Sum :",total)
+
+## Print numbers from 10 to 1 in reverse order.
+
+for i in range (21,0,-1) :
+    print(i)
+
+## 20 se 1 tak reverse counting print karo, but only odd numbers.
+
+for i in range(20,0,-1):
+    if(i%2!=0) :
+        print(i)
+
+## Print numbers from 1 to 10 using a while loop.
+i =1
+
+while i <= 10 :
+    print(i)
+    i= i+1
+
+## Table of n no...
+
+n =  int(input("Enter a no:"))
+i=1
+while (i <=10):
+    print(n,"x",i,"=",n*i)
+    i= i+1
